@@ -1,43 +1,5 @@
 [
   {
-    "id": "track-rtx-49",
-    "type": "GPU",
-    "source": "rtx",
-    "comparison": true,
-    "name": "ASUS GeForce RTX 5080 TUF Gaming Overclocked Triple Fan 16GB GDDR7",
-    "brand": "ASUS",
-    "retailer": "Amazon",
-    "price": 2099.99,
-    "before": 2399.99,
-    "observed": "2026-11-29",
-    "basis": "Median daily low",
-    "historyDays": 14,
-    "spec": "TUF-RTX5080-O16G-GAMING",
-    "url": "https://www.amazon.com/dp/B0DQSMMCSH",
-    "sourceUrl": "https://rtx.live/cards/asus-geforce-rtx-5080-tuf-gaming-overclocked-triple-fan-16gb-gddr7",
-    "image": "https://rtx.live/media/cards/tufrtx5080o16g.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
-  },
-  {
-    "id": "track-rtx-93",
-    "type": "GPU",
-    "source": "rtx",
-    "comparison": true,
-    "name": "Gigabyte GeForce RTX 5080 AERO SFF Overclocked Triple Fan 16GB GDDR7",
-    "brand": "Gigabyte",
-    "retailer": "Amazon",
-    "price": 1949.99,
-    "before": 2259.99,
-    "observed": "2026-11-29",
-    "basis": "Median daily low",
-    "historyDays": 14,
-    "spec": "GV-N5080AERO OC-16GD",
-    "url": "https://www.amazon.com/dp/B0DSQ3B6PH",
-    "sourceUrl": "https://rtx.live/cards/gigabyte-geforce-rtx-5080-aero-sff-overclocked-triple-fan-16gb-gddr7",
-    "image": "https://rtx.live/media/cards/gvn5080aerooc16.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
-  },
-  {
     "id": "track-rtx-131",
     "type": "GPU",
     "source": "rtx",
@@ -54,7 +16,7 @@
     "url": "https://www.amazon.com/dp/B0DZZ63JXD",
     "sourceUrl": "https://rtx.live/cards/msi-geforce-rtx-5070-ti-shadow-3x-overclocked-triple-fan-16gb-gddr7",
     "image": "https://rtx.live/media/cards/rtx5070ti16gsha.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-rtx-159",
@@ -73,7 +35,7 @@
     "url": "https://www.microcenter.com/product/690480/pny-nvidia-geforce-rtx-5070-argb-epic-x-overclocked-triple-fan-12gb-gddr7-pcie-50-graphics-card",
     "sourceUrl": "https://rtx.live/cards/pny-geforce-rtx-5070-argb-epic-x-overclocked-triple-fan-12gb-gddr7",
     "image": "https://rtx.live/media/cards/vcg507012tfxxpb1o.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-rtx-119",
@@ -92,7 +54,7 @@
     "url": "https://www.microcenter.com/product/694554/msi-nvidia-geforce-rtx-5060-ti-gaming-trio-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card",
     "sourceUrl": "https://rtx.live/cards/msi-geforce-rtx-5060-ti-gaming-trio-overclocked-triple-fan-16gb-gddr7",
     "image": "https://rtx.live/media/cards/rtx5060ti16ggmt.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-rtx-559",
@@ -111,7 +73,7 @@
     "url": "https://www.microcenter.com/product/695842/pny-nvidia-geforce-rtx-5060-ti-epic-x-rgb-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card",
     "sourceUrl": "https://rtx.live/cards/pny-geforce-rtx-5060-ti-16gb-epic-x-rgb-oc-triple-fan",
     "image": "https://rtx.live/media/cards/vcg5060t16tfxxpb1o.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-rtx-136",
@@ -130,26 +92,7 @@
     "url": "https://www.microcenter.com/product/692299/msi-nvidia-geforce-rtx-5070-ventus-3x-overclocked-triple-fan-12gb-gddr7-pcie-50-graphics-card",
     "sourceUrl": "https://rtx.live/cards/msi-geforce-rtx-5070-ventus-3x-overclocked-triple-fan-12gb-gddr7",
     "image": "https://rtx.live/media/cards/rtx507012gv3xoc.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
-  },
-  {
-    "id": "track-rtx-198",
-    "type": "GPU",
-    "source": "rtx",
-    "comparison": true,
-    "name": "Zotac GeForce RTX 5070 SOLID Triple Fan 12GB GDDR7",
-    "brand": "ZOTAC",
-    "retailer": "Micro Center",
-    "price": 899.99,
-    "before": 1129.99,
-    "observed": "2026-11-29",
-    "basis": "Next lowest retailer",
-    "historyDays": 14,
-    "spec": "ZT-B50700D-10P",
-    "url": "https://www.microcenter.com/product/692369/zotac-nvidia-geforce-rtx-5070-solid-triple-fan-12gb-gddr7-pcie-50-graphics-card",
-    "sourceUrl": "https://rtx.live/cards/zotac-geforce-rtx-5070-solid-triple-fan-12gb-gddr7",
-    "image": "https://rtx.live/media/cards/ztb50700d10p.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-rtx-123",
@@ -168,7 +111,7 @@
     "url": "https://www.microcenter.com/product/694558/msi-nvidia-geforce-rtx-5060-ti-ventus-2x-plus-overclocked-dual-fan-16gb-gddr7-pcie-50-graphics-card",
     "sourceUrl": "https://rtx.live/cards/msi-geforce-rtx-5060-ti-ventus-2x-plus-overclocked-dual-fan-16gb-gddr7",
     "image": "https://rtx.live/media/cards/5060ti16gv2xop.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-rtx-193",
@@ -187,7 +130,7 @@
     "url": "https://www.microcenter.com/product/706600/zotac-nvidia-geforce-rtx-5060-ti-twin-edge-white-overclocked-dual-fan-8gb-gddr7-pcie-50-graphics-card",
     "sourceUrl": "https://rtx.live/cards/zotac-geforce-rtx-5060-ti-twin-edge-white-overclocked-dual-fan-8gb-gddr7",
     "image": "https://rtx.live/media/cards/ztb50610q10a.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-vga-2526",
@@ -206,7 +149,7 @@
     "url": "https://www.walmart.com/ip/16228257323",
     "sourceUrl": "https://vga.live/cards/xfx-amd-radeon-rx-9070-xt-swift-triple-fan-16gb-gddr6",
     "image": "https://vga.live/media/cards/rx97tswf3b9.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-vga-2527",
@@ -225,7 +168,26 @@
     "url": "https://www.bestbuy.com/product/xfx-swift-amd-radeon-rx-9070xt-16gb-gddr6-pci-express-5-0-gaming-graphics-card-white/J39HPQ8XPT/sku/6620456",
     "sourceUrl": "https://vga.live/cards/xfx-amd-radeon-rx-9070-xt-swift-white-triple-fan-16gb-gddr6",
     "image": "https://vga.live/media/cards/rx97tswf3w9.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
+  },
+  {
+    "id": "track-vga-1710",
+    "type": "GPU",
+    "source": "vga",
+    "comparison": true,
+    "name": "ASUS Prime Radeon RX 9070 OC Edition 16GB GDDR6",
+    "brand": "ASUS",
+    "retailer": "Micro Center",
+    "price": 799.99,
+    "before": 899.99,
+    "observed": "2026-11-29",
+    "basis": "Next lowest retailer",
+    "historyDays": 14,
+    "spec": "PRIME-RX9070-O16G",
+    "url": "https://www.microcenter.com/product/689792/asus-amd-radeon-rx-9070-prime-overclocked-triple-fan-16gb-gddr6-pcie-50-graphics-card",
+    "sourceUrl": "https://vga.live/cards/asus-prime-radeon-rx-907016gb-gddr6",
+    "image": "https://vga.live/media/cards/primerx9070o16g.jpg",
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-vga-36196",
@@ -244,7 +206,7 @@
     "url": "https://www.amazon.com/dp/B0DW4FRCQR",
     "sourceUrl": "https://vga.live/cards/xfx-swift-radeon-rx-9070-xt-rx-9070xt-triple-fan-gaming-edition-16gb-gddr6",
     "image": "https://vga.live/media/cards/rx97tswf3ba.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-vga-1951",
@@ -263,7 +225,7 @@
     "url": "https://www.microcenter.com/product/711408/sapphire-technology-amd-radeon-rx-9070-gre-pulse-dual-fan-graphics-card",
     "sourceUrl": "https://vga.live/cards/sapphire-pulse-radeon-rx-9070-gre-graphics-12gb-gddr6",
     "image": "https://vga.live/media/cards/113540120g.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-vga-1806",
@@ -282,7 +244,7 @@
     "url": "https://www.microcenter.com/product/696246/powercolor-amd-radeon-rx-9060-xt-reaper-dual-fan-16gb-gddr6-pcie-50-graphics-card",
     "sourceUrl": "https://vga.live/cards/powercolor-reaper-radeon-rx-9060-xt-16gb-gddr6",
     "image": "https://vga.live/media/cards/rx9060xt16ga.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-vga-1761",
@@ -301,7 +263,7 @@
     "url": "https://www.centralcomputer.com/asus-dual-rx9060xt-16g-amd-radeon-rx-9060-xt-dual-edition-16g-graphics-card-pcie-5-0-3x-displayport-2-1-1x-hdmi-2-1.html",
     "sourceUrl": "https://vga.live/cards/asus-amd-radeon-rx-9060-xt-dual-fan-16gb-gddr6",
     "image": "https://vga.live/media/cards/dualrx9060xt16g.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-vga-2517",
@@ -320,7 +282,7 @@
     "url": "https://www.walmart.com/ip/16917400385",
     "sourceUrl": "https://vga.live/cards/xfx-amd-radeon-rx-9060-xt-swift-overclocked-triple-fan-16gb-gddr6",
     "image": "https://vga.live/media/cards/rx96ts316b7.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-vga-2519",
@@ -339,7 +301,7 @@
     "url": "https://www.walmart.com/ip/20200608619",
     "sourceUrl": "https://vga.live/cards/xfx-amd-radeon-rx-9060-xt-swift-white-overclocked-triple-fan-16gb-gddr6",
     "image": "https://vga.live/media/cards/rx96ts316w7.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-vga-7154",
@@ -358,7 +320,7 @@
     "url": "https://www.walmart.com/ip/20865716480",
     "sourceUrl": "https://vga.live/cards/xfx-oc-white-gaming-edition-radeon-rx-9060-xt-16gb-gddr6",
     "image": "https://vga.live/media/cards/rx96tsw16wq.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-vga-7174",
@@ -377,26 +339,7 @@
     "url": "https://www.walmart.com/ip/20109470078",
     "sourceUrl": "https://vga.live/cards/xfx-swift-amd-radeon-rx-9060-xt-oc-gaming-edition-with-16gb-gddr6",
     "image": "https://vga.live/media/cards/rx96tsw16bq.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
-  },
-  {
-    "id": "track-vga-1827",
-    "type": "GPU",
-    "source": "vga",
-    "comparison": true,
-    "name": "PowerColor AMD Radeon RX 9070 Reaper Triple Fan 16GB GDDR6",
-    "brand": "PowerColor",
-    "retailer": "Micro Center",
-    "price": 899.99,
-    "before": 1118.88,
-    "observed": "2026-11-29",
-    "basis": "Next lowest retailer",
-    "historyDays": 14,
-    "spec": "RX9070 16G-A",
-    "url": "https://www.microcenter.com/product/689906/powercolor-amd-radeon-rx-9070-reaper-triple-fan-16gb-gddr6-pcie-50-graphics-card",
-    "sourceUrl": "https://vga.live/cards/powercolor-amd-radeon-rx-9070-reaper-triple-fan-16gb-gddr6",
-    "image": "https://vga.live/media/cards/rx907016ga.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-cpu-2103",
@@ -415,7 +358,7 @@
     "url": "https://www.microcenter.com/product/707439/intel-core-ultra-5-250kf-plus-arrow-lake-eighteen-core-lga-1851-boxed-processor-heatsink-not-included",
     "sourceUrl": "https://cpu.live/cpus/intel-core-ultra-5-250kf-plus",
     "image": "https://cpu.live/media/cards/bx80768250kf.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-cpu-1893",
@@ -434,7 +377,7 @@
     "url": "https://www.microcenter.com/product/682195/amd-ryzen-9-5900xt-vermeer-am4-330ghz-16-core-boxed-processor-heatsink-not-included",
     "sourceUrl": "https://cpu.live/cpus/amd-ryzen-9-5900xt",
     "image": "https://cpu.live/media/cards/100100001581wof.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-cpu-7915",
@@ -453,7 +396,7 @@
     "url": "https://www.centralcomputer.com/amd-ryzen-7-9850x3d-oem-tray-without-cooler-8-cores-16-threads-4-7ghz-base-clock-5-6ghz-max-turbo-120w-tdp-amd-radeon.html",
     "sourceUrl": "https://cpu.live/cpus/amd-ryzen-7-9850x3d-tray",
     "image": "https://cpu.live/media/cards/100000001973.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-cpu-1793",
@@ -462,17 +405,17 @@
     "comparison": true,
     "name": "Intel Core i7-12700KF",
     "brand": "Intel",
-    "retailer": "Amazon",
-    "price": 259.97,
+    "retailer": "Newegg",
+    "price": 258.99,
     "before": 284.99,
     "observed": "2026-11-22",
     "basis": "Median daily low",
     "historyDays": 7,
     "spec": "BX8071512700KF",
-    "url": "https://www.amazon.com/dp/B09FXKHN7M",
+    "url": "https://www.newegg.com/intel-core-i7-12th-gen-core-i7-12700kf-alder-lake-lga-1700-desktop-cpu-processor/p/9SIA2W0K4Z1309",
     "sourceUrl": "https://cpu.live/cpus/intel-core-i7-12700kf",
     "image": "https://cpu.live/media/cards/bx8071512700kf.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-cpu-3041",
@@ -491,7 +434,7 @@
     "url": "https://www.newegg.com/p/9SIC5BHM8S0345",
     "sourceUrl": "https://cpu.live/cpus/amd-ryzen-9-7950x3d",
     "image": "https://cpu.live/media/cards/100100000908wo.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-cpu-3044",
@@ -502,7 +445,7 @@
     "brand": "AMD",
     "retailer": "Micro Center",
     "price": 399.99,
-    "before": 449.1,
+    "before": 448.09,
     "observed": "2026-11-22",
     "basis": "Next lowest retailer",
     "historyDays": 7,
@@ -510,7 +453,7 @@
     "url": "https://www.microcenter.com/product/674519/amd-ryzen-9-7950x-raphael-am5-45ghz-16-core-boxed-processor-heatsink-not-included",
     "sourceUrl": "https://cpu.live/cpus/amd-ryzen-9-7950x",
     "image": "https://cpu.live/media/cards/100100000514wo.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-cpu-3057",
@@ -529,7 +472,7 @@
     "url": "https://www.amazon.com/dp/B0D6NNDQ92",
     "sourceUrl": "https://cpu.live/cpus/amd-ryzen-7-5800xt",
     "image": "https://cpu.live/media/cards/100100001582box.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-cpu-3047",
@@ -548,7 +491,7 @@
     "url": "https://www.microcenter.com/product/680439/amd-ryzen-5-8400f-phoenix-am5-420ghz-6-core-boxed-processor-wraith-stealth-cooler-included",
     "sourceUrl": "https://cpu.live/cpus/amd-ryzen-5-8400f-phoenix-am5",
     "image": "https://cpu.live/media/cards/100100001591bo.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-motherboards-31452",
@@ -567,7 +510,7 @@
     "url": "https://www.walmart.com/ip/16765100887",
     "sourceUrl": "https://motherboards.live/motherboards/msi-b850m-p-pro-wifi-micro-atx-am5",
     "image": "https://motherboards.live/media/cards/prob850mpwifi.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-motherboards-30095",
@@ -586,7 +529,7 @@
     "url": "https://www.microcenter.com/product/662589/asus-b760m-ct-csm-pro-intel-lga-1700-microatx-motherboard",
     "sourceUrl": "https://motherboards.live/motherboards/asus-pro-b760m-ct-csm-micro-atx-lga1700",
     "image": "https://motherboards.live/media/cards/prob760mctcsm.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-motherboards-29932",
@@ -596,7 +539,7 @@
     "name": "ASUS PRIME B840-PLUS WIFI ATX AM5",
     "brand": "ASUS",
     "retailer": "Newegg",
-    "price": 165.65,
+    "price": 165.85,
     "before": 194.99,
     "observed": "2026-11-29",
     "basis": "Median daily low",
@@ -605,7 +548,7 @@
     "url": "https://www.newegg.com/asus-motherboards-amd-am5/p/9SICANDMAY9289",
     "sourceUrl": "https://motherboards.live/motherboards/asus-prime-b840-plus-wifi-atx-am5",
     "image": "https://motherboards.live/media/cards/primeb840pluswifi.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-motherboards-31141",
@@ -624,7 +567,7 @@
     "url": "https://www.centralcomputer.com/gigabyte-x870-gaming-wifi6-amd-am5-lga-1718-motherboard-atx-ddr5-4x-m-2-pcie-5-0-usb4-wifi6-2-5gbe-lan-ez-latch-5-year-wa.html",
     "sourceUrl": "https://motherboards.live/motherboards/gigabyte-x870-gaming-wifi6-atx-am5",
     "image": "https://motherboards.live/media/cards/x870gamingwifi6.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-motherboards-30406",
@@ -643,7 +586,7 @@
     "url": "https://www.newegg.com/gigabyte-z890-aorus-pro-ice-atx-motherboards-intel-intel-z890-lga-1851/p/9SIBYT0M6E5992",
     "sourceUrl": "https://motherboards.live/motherboards/gigabyte-z890-aorus-pro-ice-atx-lga1851",
     "image": "https://motherboards.live/media/cards/z890aorusproice.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-motherboards-30598",
@@ -662,7 +605,7 @@
     "url": "https://www.centralcomputer.com/msi-mag-z890-tomahawk-wifi-atx-motherboard-lga1851-intel-core-ultra-series-2-ready-256-gb-ddr5-sdram-maximum-5gbps-lan-wi-fi-7.html",
     "sourceUrl": "https://motherboards.live/motherboards/msi-mag-z890-tomahawk-wifi-atx-lga1851",
     "image": "https://motherboards.live/media/cards/magz890tomahawkwifi.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-motherboards-31140",
@@ -673,7 +616,7 @@
     "brand": "ASUS",
     "retailer": "Micro Center",
     "price": 55.05,
-    "before": 195.26,
+    "before": 194.62,
     "observed": "2026-11-29",
     "basis": "Next lowest retailer",
     "historyDays": 14,
@@ -681,7 +624,7 @@
     "url": "https://www.microcenter.com/product/694255/asus-pro-q870m-c-csm-intel-lga-1851-microatx-motherboard",
     "sourceUrl": "https://motherboards.live/motherboards/asus-pro-q870m-c-csm-micro-atx-lga1851",
     "image": "https://motherboards.live/media/cards/90mb1kemmvaayc.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-motherboards-31389",
@@ -700,7 +643,7 @@
     "url": "https://www.walmart.com/ip/5305234435",
     "sourceUrl": "https://motherboards.live/motherboards/gigabyte-b650-gaming-x-ax-v2-atx-am5",
     "image": "https://motherboards.live/media/cards/b650gamxaxv2.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-motherboards-31368",
@@ -719,7 +662,7 @@
     "url": "https://www.microcenter.com/product/700658/gigabyte-x870-aorus-tachyon-ice-amd-am5-eatx-motherboard",
     "sourceUrl": "https://motherboards.live/motherboards/gigabyte-x870-aorus-tachyon-ice-e-atx-am5",
     "image": "https://motherboards.live/media/cards/x870atachyonice.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-motherboards-30962",
@@ -738,7 +681,7 @@
     "url": "https://www.newegg.com/asus-motherboards-amd/p/9SIAM8DKUR9186",
     "sourceUrl": "https://motherboards.live/motherboards/asus-tuf-gaming-b850-e-wifi-atx-am5",
     "image": "https://motherboards.live/media/cards/tufgamingb850ewifi.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-rams-2773",
@@ -757,7 +700,26 @@
     "url": "https://www.microcenter.com/product/686766/crucial-pro-32gb-(2-x-16gb)-ddr5-6400-pc5-51200-cl38-dual-channel-desktop-memory-kit-cp2k16g64c38u5w-white",
     "sourceUrl": "https://rams.live/memory/crucial-pro-32gb-2x16gb-ddr5-6400-cl38-2",
     "image": "https://rams.live/media/cards/cp2k16g64c38u5w.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
+  },
+  {
+    "id": "track-rams-3977",
+    "type": "RAM",
+    "source": "rams",
+    "comparison": true,
+    "name": "Corsair Vengeance RGB 32GB (2x16GB) DDR5-6000 CL30 Gray (CMH32GX5M2B6000Z30K)",
+    "brand": "Corsair",
+    "retailer": "Amazon",
+    "price": 579.99,
+    "before": 657.99,
+    "observed": "2026-11-22",
+    "basis": "Next lowest retailer",
+    "historyDays": 7,
+    "spec": "CMH32GX5M2B6000Z30K",
+    "url": "https://www.amazon.com/dp/B0BPTKD797",
+    "sourceUrl": "https://rams.live/memory/corsair-vengeance-rgb-32gb-2x16gb-ddr5-6000-cl30-2",
+    "image": "https://rams.live/media/cards/cmh32gx5m2b6000z30k.jpg",
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-rams-3972",
@@ -776,7 +738,7 @@
     "url": "https://www.amazon.com/dp/B0B3HGJ4V7",
     "sourceUrl": "https://rams.live/memory/teamgroup-t-force-delta-rgb-32gb-2x16gb-ddr5-6000-cl30-2",
     "image": "https://rams.live/media/cards/ff4d532g6000hc30dc01.jpg",
-    "storeCheckedAt": "2026-12-02T04:17:07.349Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-rams-2766",
@@ -795,7 +757,7 @@
     "url": "https://www.walmart.com/ip/1080638727",
     "sourceUrl": "https://rams.live/memory/teamgroup-t-force-delta-rgb-32gb-2x16gb-ddr5-6000-cl30",
     "image": "https://rams.live/media/cards/ff3d532g6000hc.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-rams-5045",
@@ -804,17 +766,17 @@
     "comparison": true,
     "name": "Crucial Pro 64GB (2x32GB) DDR4-3200 CL22",
     "brand": "Crucial",
-    "retailer": "Newegg",
-    "price": 539,
+    "retailer": "Micro Center",
+    "price": 499.99,
     "before": 629.99,
     "observed": "2026-11-29",
     "basis": "Median daily low",
     "historyDays": 14,
     "spec": "CP2K32G4DFRA32A",
-    "url": "https://www.newegg.com/crucial-pro-64gb-ddr4-3200-cas-latency-cl22-desktop-memory-black/p/9SIA12KK127944",
+    "url": "https://www.microcenter.com/product/666570/crucial-pro-64gb-(2-x-32gb)-ddr4-3200-pc4-25600-cl22-dual-channel-desktop-memory-kit-cp2k32g4dfra32a-black",
     "sourceUrl": "https://rams.live/memory/crucial-pro-64gb-2x32gb-ddr4-3200-cl22",
     "image": "https://rams.live/media/cards/cp2k32g4dfra32a.jpg",
-    "storeCheckedAt": "2026-12-02T04:20:46.659Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-rams-1797",
@@ -833,7 +795,7 @@
     "url": "https://www.amazon.com/dp/B08PJNVWNZ",
     "sourceUrl": "https://rams.live/memory/teamgroup-t-force-vulcan-z-16gb-2x8gb-ddr4-3200-cl16",
     "image": "https://rams.live/media/cards/tlzgd416g3200hc16fdc01.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-rams-2711",
@@ -852,7 +814,7 @@
     "url": "https://www.microcenter.com/product/680458/teamgroup-t-create-expert-32gb-(2-x-16gb)-ddr5-6400-pc5-51200-cl32-dual-channel-desktop-memory-kit-ctcwd532g6400hc32adc01-white",
     "sourceUrl": "https://rams.live/memory/teamgroup-t-create-expert-32gb-2x16gb-ddr5-6400-cl32",
     "image": "https://rams.live/media/cards/ctcwd532g6400hc32adc01.jpg",
-    "storeCheckedAt": "2026-12-02T04:20:46.659Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-rams-2718",
@@ -871,7 +833,26 @@
     "url": "https://www.microcenter.com/product/705091/corsair-vengeance-32gb-(2-x-16gb)-ddr5-6000-pc5-48000-cl38-dual-channel-desktop-memory-kit-cmk32gx5m2b6000z38-gray",
     "sourceUrl": "https://rams.live/memory/corsair-vengeance-32gb-2x16gb-ddr5-6000-cl38",
     "image": "https://rams.live/media/cards/cmk32gx5m2b6z38.jpg",
-    "storeCheckedAt": "2026-12-02T04:20:46.659Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
+  },
+  {
+    "id": "track-rams-6384",
+    "type": "RAM",
+    "source": "rams",
+    "comparison": true,
+    "name": "G.SKILL Trident Z5 Royal Neo 32GB (2x16GB) DDR5-6000 CL28 Silver",
+    "brand": "G.SKILL",
+    "retailer": "Amazon",
+    "price": 759.99,
+    "before": 1129.99,
+    "observed": "2026-11-21",
+    "basis": "Median daily low",
+    "historyDays": 4,
+    "spec": "F5-6000J2836G16GX2-TR5NS",
+    "url": "https://www.amazon.com/dp/B0DD2LKVMD",
+    "sourceUrl": "https://rams.live/memory/gskill-trident-z5-royal-neo-32gb-2x16gb-ddr5-6000-cl28-2",
+    "image": "https://rams.live/media/cards/f56000j2836g16gx2tr5ns.jpg",
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-rams-2724",
@@ -890,7 +871,7 @@
     "url": "https://www.microcenter.com/product/688526/corsair-vengeance-rgb-32gb-(2-x-16gb)-ddr5-6000-pc5-48000-cl36-dual-channel-desktop-memory-kit-cmh32gx5m2m6000z36-black",
     "sourceUrl": "https://rams.live/memory/corsair-vengeance-rgb-32gb-2x16gb-ddr5-6000-cl36",
     "image": "https://rams.live/media/cards/cmh32gx5m2m6000z36.jpg",
-    "storeCheckedAt": "2026-12-02T04:13:00.585Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-rams-3796",
@@ -900,7 +881,7 @@
     "name": "Kingston FURY Beast 32GB (2x16GB) DDR5-6000 CL30 Black EXPO",
     "brand": "Kingston",
     "retailer": "Amazon",
-    "price": 862.01,
+    "price": 851.93,
     "before": 1018.85,
     "observed": "2026-11-29",
     "basis": "Median daily low",
@@ -909,7 +890,7 @@
     "url": "https://www.amazon.com/dp/B0CYHC58P6",
     "sourceUrl": "https://rams.live/memory/kingston-fury-beast-32gb-2x16gb-ddr5-6000-cl30-3",
     "image": "https://rams.live/media/cards/kf560c30bbek232.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-rams-8821",
@@ -929,6 +910,25 @@
     "sourceUrl": "https://rams.live/memory/kingston-vengeance-8gb-ddr5-5600-cl46",
     "image": "https://rams.live/media/cards/kcp556us68.jpg",
     "storeCheckedAt": "2026-12-02T04:08:47.729Z"
+  },
+  {
+    "id": "track-ssd-2091",
+    "type": "Storage",
+    "source": "ssd",
+    "comparison": true,
+    "name": "Seagate FireCuda X1070 2TB M.2 2280 NVMe PCIe 4.0",
+    "brand": "Seagate",
+    "retailer": "Micro Center",
+    "price": 309.99,
+    "before": 349,
+    "observed": "2026-11-29",
+    "basis": "Next lowest retailer",
+    "historyDays": 14,
+    "spec": "ZP2000GS3A001",
+    "url": "https://www.microcenter.com/product/707305/seagate-x1070-2tb-3d-qlc-nand-flash-pcie-gen-4-x4-nvme-m2-internal-ssd",
+    "sourceUrl": "https://ssd.live/ssds/seagate-firecuda-x1070-2tb-m2-2280-nvme-pcie-40",
+    "image": "https://ssd.live/media/cards/zp2000gs3a001.jpg",
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-ssd-6925",
@@ -969,25 +969,6 @@
     "storeCheckedAt": "2026-12-02T04:17:07.349Z"
   },
   {
-    "id": "track-ssd-2851",
-    "type": "Storage",
-    "source": "ssd",
-    "comparison": true,
-    "name": "SanDisk Optimus GX 7100M 1TB M.2 2230 NVMe PCIe 4.0",
-    "brand": "SanDisk",
-    "retailer": "Walmart",
-    "price": 199.99,
-    "before": 229.99,
-    "observed": "2026-11-29",
-    "basis": "Next lowest retailer",
-    "historyDays": 14,
-    "spec": "SDSP71100TAT-000E0",
-    "url": "https://www.walmart.com/ip/20301000740",
-    "sourceUrl": "https://ssd.live/ssds/sandisk-optimus-gx-7100m-1tb-m2-2230-nvme-pcie-40",
-    "image": "https://ssd.live/media/cards/sdsp71100tat000e0.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
-  },
-  {
     "id": "track-ssd-5360",
     "type": "Storage",
     "source": "ssd",
@@ -1004,7 +985,7 @@
     "url": "https://www.bhphotovideo.com/c/product/1878202-REG/samsung_mz_vap1t0cw_1tb_9100_pro_pcie.html",
     "sourceUrl": "https://ssd.live/ssds/samsung-9100-pro-1tb-m2-2280-nvme-pcie-50-with-heatsink",
     "image": "https://ssd.live/media/cards/mzvap1t0cw.jpg",
-    "storeCheckedAt": "2026-12-02T04:08:47.729Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-ssd-5391",
@@ -1042,7 +1023,7 @@
     "url": "https://www.newegg.com/samsung-4tb-9100-pro-nvme-2-0/p/9SIBFJRKGM0500",
     "sourceUrl": "https://ssd.live/ssds/samsung-9100-pro-4tb-m2-2280-nvme-pcie-50-with-heatsink",
     "image": "https://ssd.live/media/cards/mzvap4t0cw.jpg",
-    "storeCheckedAt": "2026-12-02T04:23:51.977Z"
+    "storeCheckedAt": "2026-12-02T15:33:00.355Z"
   },
   {
     "id": "track-ssd-2827",
