@@ -2,26 +2,12 @@
   "market": "US",
   "currency": "USD",
   "quotes": {
-    "zbv-cp-9020295-na": {
-      "retailer": "Corsair",
-      "url": "https://www.corsair.com/us/en/p/psu/cp-9020295-na/rme-series-rm750e-fully-modular-low-noise-atx-power-supply-cp-9020295-na",
-      "price": 89.99,
-      "checked": 1796242602859,
-      "observed": 1796242602859,
-      "source": "https://www.corsair.com/us/en/p/psu/cp-9020295-na/rme-series-rm750e-fully-modular-low-noise-atx-power-supply-cp-9020295-na",
-      "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/rme-series-2025/Gallery/CP-9020295-NA_01.webp",
-      "market": "US",
-      "currency": "USD",
-      "compared": 1,
-      "before": 0,
-      "basis": "Next lowest retailer"
-    },
     "zbv-cl-p105-al12sw-a": {
       "retailer": "Thermaltake USA",
       "url": "https://thermaltakeusa.com/products/ux200-se-argb-lighting-cpu-cooler-cl-p105-al12sw-a?variant=45794180956481",
       "price": 29.99,
-      "observed": 1796242603150,
-      "checked": 1796242603150,
+      "observed": 1796266192709,
+      "checked": 1796266192709,
       "source": "https://thermaltakeusa.com/products/ux200-se-argb-lighting-cpu-cooler-cl-p105-al12sw-a",
       "market": "US",
       "currency": "USD",
@@ -33,8 +19,8 @@
       "retailer": "Thermaltake USA",
       "url": "https://thermaltakeusa.com/products/view-170-tg-argb-snow-micro-chassis-ca-1z4-00m6wn-00?variant=48780294652225",
       "price": 59.99,
-      "observed": 1796242603308,
-      "checked": 1796242603308,
+      "observed": 1796266195098,
+      "checked": 1796266195098,
       "source": "https://thermaltakeusa.com/products/view-170-tg-argb-snow-micro-chassis-ca-1z4-00m6wn-00",
       "market": "US",
       "currency": "USD",
@@ -44,7 +30,7 @@
     }
   },
   "deals": [],
-  "checked": 1796242603397,
-  "expires": 1796242648397,
+  "checked": 1796266195550,
+  "expires": 1796266240550,
   "available": true
 }
