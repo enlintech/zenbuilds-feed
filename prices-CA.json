@@ -2,6 +2,19 @@
   "market": "CA",
   "currency": "CAD",
   "quotes": {
+    "zbv-100-100001405wof": {
+      "url": "https://www.shoprbc.com/ca/shop/product_details.php?pid=59856704",
+      "retailer": "shopRBC",
+      "market": "CA",
+      "currency": "CAD",
+      "price": 238.96,
+      "before": 346,
+      "image": "https://www.shoprbc.com/images/alts/0160x0160_c0aa9f29c487d6dc38278274eb783123_c24a7f842c80e2058096e3841128b602d0fa2be7.jpg",
+      "observed": 1796335650605,
+      "checked": 1796335650605,
+      "compared": 2,
+      "basis": "Retailer regular price"
+    },
     "zbv-100-100001404wof": {
       "url": "https://www.bestbuy.ca/en-ca/product/amd-ryzen-7-9700x-8-core-5-5ghz-am5-processor/18166461",
       "retailer": "Best Buy Canada",
@@ -10,8 +23,8 @@
       "price": 319.98,
       "before": 449.98,
       "image": "",
-      "observed": 1796321929942,
-      "checked": 1796321929942,
+      "observed": 1796335650552,
+      "checked": 1796335650552,
       "compared": 2,
       "basis": "Retailer regular price"
     },
@@ -23,23 +36,10 @@
       "price": 311,
       "before": 0,
       "image": "https://www.shoprbc.com/images/alts/0160x0160_bbd263b151654df0427e712d947b6e27_f9ce3a422b4fd433914309a512d489b89c5c6fed.jpg",
-      "observed": 1796321929949,
-      "checked": 1796321929949,
+      "observed": 1796335650564,
+      "checked": 1796335650564,
       "compared": 1,
       "basis": "Next lowest retailer"
-    },
-    "zbv-100-100001405wof": {
-      "url": "https://www.shoprbc.com/ca/shop/product_details.php?pid=59856704",
-      "retailer": "shopRBC",
-      "market": "CA",
-      "currency": "CAD",
-      "price": 238.96,
-      "before": 346,
-      "image": "https://www.shoprbc.com/images/alts/0160x0160_c0aa9f29c487d6dc38278274eb783123_c24a7f842c80e2058096e3841128b602d0fa2be7.jpg",
-      "observed": 1796321929964,
-      "checked": 1796321929964,
-      "compared": 2,
-      "basis": "Retailer regular price"
     },
     "zbv-b550m-pro-vdh-wifi": {
       "url": "https://www.bestbuy.ca/en-ca/product/msi-b550m-pro-vdh-wifi-micro-atx-lga-am4-ddr4-motherboard-for-amd-ryzen-3000-5000-series-cpus/15799610",
@@ -49,8 +49,8 @@
       "price": 119.98,
       "before": 124.98,
       "image": "",
-      "observed": 1796321930125,
-      "checked": 1796321930125,
+      "observed": 1796335650570,
+      "checked": 1796335650570,
       "compared": 1,
       "basis": "Retailer regular price"
     },
@@ -62,21 +62,8 @@
       "price": 971,
       "before": 0,
       "image": "https://www.shoprbc.com/images/alts/0160x0160_a24c68e496ca3c33bc75d79c0c8f1ca1_69600f3c7cd56dd015eac3b2702ee576fedf6f32.jpg",
-      "observed": 1796321930163,
-      "checked": 1796321930163,
-      "compared": 1,
-      "basis": "Next lowest retailer"
-    },
-    "zbv-cmk64gx5m2b6000z30": {
-      "url": "https://www.bestbuy.ca/en-ca/product/corsair-vengeance-64gb-2-x-32gb-ddr5-6000mhz-desktop-memory-cmk64gx5m2b6000z30/19263147",
-      "retailer": "Best Buy Canada",
-      "market": "CA",
-      "currency": "CAD",
-      "price": 1814.99,
-      "before": 0,
-      "image": "",
-      "observed": 1796321930238,
-      "checked": 1796321930238,
+      "observed": 1796335650782,
+      "checked": 1796335650782,
       "compared": 1,
       "basis": "Next lowest retailer"
     },
@@ -88,21 +75,21 @@
       "price": 359.99,
       "before": 0,
       "image": "",
-      "observed": 1796321930250,
-      "checked": 1796321930250,
+      "observed": 1796335650795,
+      "checked": 1796335650795,
       "compared": 1,
       "basis": "Next lowest retailer"
     },
-    "zbv-dual-rtx5060ti-o8g": {
-      "url": "https://www.shoprbc.com/ca/shop/product_details.php?pid=60006398",
-      "retailer": "shopRBC",
+    "zbv-cmk64gx5m2b6000z30": {
+      "url": "https://www.bestbuy.ca/en-ca/product/corsair-vengeance-64gb-2-x-32gb-ddr5-6000mhz-desktop-memory-cmk64gx5m2b6000z30/19263147",
+      "retailer": "Best Buy Canada",
       "market": "CA",
       "currency": "CAD",
-      "price": 907,
+      "price": 1814.99,
       "before": 0,
-      "image": "https://www.shoprbc.com/images/alts/0160x0160_8a2270dfddf13b99ebd3bdfb43fb7a39_9d6012dc2529e861fdd0f2ac6e7aa646e72ab755.jpg",
-      "observed": 1796321930273,
-      "checked": 1796321930273,
+      "image": "",
+      "observed": 1796335650871,
+      "checked": 1796335650871,
       "compared": 1,
       "basis": "Next lowest retailer"
     },
@@ -114,8 +101,8 @@
       "price": 215,
       "before": 0,
       "image": "https://www.shoprbc.com/images/alts/0160x0160_9a308e6416e5604c73ddd32f98fcbdbc_4411a451d63c14680aa6f39520b56f81d5314834.jpg",
-      "observed": 1796321930388,
-      "checked": 1796321930388,
+      "observed": 1796335650924,
+      "checked": 1796335650924,
       "compared": 1,
       "basis": "Next lowest retailer"
     },
@@ -127,8 +114,21 @@
       "price": 1489,
       "before": 0,
       "image": "https://www.shoprbc.com/images/alts/0160x0160_b1e60daa2068b165b726fc9b3220e176_66143ae86d6aadbe1818ac23def538f1feea9433.jpg",
-      "observed": 1796321930417,
-      "checked": 1796321930417,
+      "observed": 1796335650977,
+      "checked": 1796335650977,
+      "compared": 1,
+      "basis": "Next lowest retailer"
+    },
+    "zbv-dual-rtx5060ti-o8g": {
+      "url": "https://www.shoprbc.com/ca/shop/product_details.php?pid=60006398",
+      "retailer": "shopRBC",
+      "market": "CA",
+      "currency": "CAD",
+      "price": 907,
+      "before": 0,
+      "image": "https://www.shoprbc.com/images/alts/0160x0160_8a2270dfddf13b99ebd3bdfb43fb7a39_9d6012dc2529e861fdd0f2ac6e7aa646e72ab755.jpg",
+      "observed": 1796335651003,
+      "checked": 1796335651003,
       "compared": 1,
       "basis": "Next lowest retailer"
     },
@@ -140,23 +140,10 @@
       "price": 636.96,
       "before": 749.95,
       "image": "https://www.shoprbc.com/images/alts/0160x0160_a3d92c223fe5c525ce8c38dc3f673e0a_fa541e5d97cac9e64b7a8a712c5e166d40c05c2e.jpg",
-      "observed": 1796321930464,
-      "checked": 1796321930464,
+      "observed": 1796335651187,
+      "checked": 1796335651187,
       "compared": 1,
       "basis": "Retailer regular price"
-    },
-    "zbv-mz-v9p1t0b-am": {
-      "url": "https://www.bestbuy.ca/en-ca/product/samsung-990-pro-1tb-nvme-pci-e-internal-solid-state-drive-mz-v9p1t0b-am-english/16624802",
-      "retailer": "Best Buy Canada",
-      "market": "CA",
-      "currency": "CAD",
-      "price": 439.99,
-      "before": 0,
-      "image": "",
-      "observed": 1796321930540,
-      "checked": 1796321930540,
-      "compared": 1,
-      "basis": "Next lowest retailer"
     },
     "zbv-cp-9020295-na": {
       "url": "https://www.bestbuy.ca/en-ca/product/corsair-rme-series-750-watt-atx-modular-power-supply/18933273",
@@ -166,8 +153,8 @@
       "price": 124.99,
       "before": 144.99,
       "image": "",
-      "observed": 1796321930762,
-      "checked": 1796321930762,
+      "observed": 1796335651243,
+      "checked": 1796335651243,
       "compared": 2,
       "basis": "Retailer regular price"
     },
@@ -179,8 +166,8 @@
       "price": 139,
       "before": 0,
       "image": "https://www.shoprbc.com/images/alts/0160x0160_6a5d272b119f1840dc64c6f78349ff88_058d3917da67c6dc45f2d9af80cc6e4fc8cff129.jpg",
-      "observed": 1796321930625,
-      "checked": 1796321930625,
+      "observed": 1796335651320,
+      "checked": 1796335651320,
       "compared": 1,
       "basis": "Next lowest retailer"
     },
@@ -192,8 +179,21 @@
       "price": 147,
       "before": 0,
       "image": "https://www.shoprbc.com/images/alts/0160x0160_cddfb7adae671e9764735fb5afe54126_29605a49b4fabb0e204d005298588b927bc7076e.jpg",
-      "observed": 1796321930641,
-      "checked": 1796321930641,
+      "observed": 1796335651390,
+      "checked": 1796335651390,
+      "compared": 1,
+      "basis": "Next lowest retailer"
+    },
+    "zbv-mz-v9p1t0b-am": {
+      "url": "https://www.bestbuy.ca/en-ca/product/samsung-990-pro-1tb-nvme-pci-e-internal-solid-state-drive-mz-v9p1t0b-am-english/16624802",
+      "retailer": "Best Buy Canada",
+      "market": "CA",
+      "currency": "CAD",
+      "price": 439.99,
+      "before": 0,
+      "image": "",
+      "observed": 1796335651455,
+      "checked": 1796335651455,
       "compared": 1,
       "basis": "Next lowest retailer"
     },
@@ -205,35 +205,9 @@
       "price": 114.99,
       "before": 139.99,
       "image": "",
-      "observed": 1796321930764,
-      "checked": 1796321930764,
+      "observed": 1796335651515,
+      "checked": 1796335651515,
       "compared": 1,
-      "basis": "Retailer regular price"
-    },
-    "zbv-cp-9020293-na": {
-      "url": "https://www.bestbuy.ca/en-ca/product/corsair-rm850e-850-watt-atx-3-1-fully-modular-power-supply-white/19327314",
-      "retailer": "Best Buy Canada",
-      "market": "CA",
-      "currency": "CAD",
-      "price": 139.95,
-      "before": 164.95,
-      "image": "",
-      "observed": 1796321930817,
-      "checked": 1796321930817,
-      "compared": 1,
-      "basis": "Retailer regular price"
-    },
-    "zbv-100-100000065box": {
-      "url": "https://www.shoprbc.com/ca/shop/product_details.php?pid=55899354",
-      "retailer": "shopRBC",
-      "market": "CA",
-      "currency": "CAD",
-      "price": 165.96,
-      "before": 514,
-      "image": "https://www.shoprbc.com/images/alts/0160x0160_7a3a1a765f30c0354417a81805bd7570_3ff1fb9cd8ca8e8dce110baea5576aa5ad44139e.jpg",
-      "observed": 1796321930929,
-      "checked": 1796321930929,
-      "compared": 2,
       "basis": "Retailer regular price"
     },
     "zbv-pro-b650m-a-wifi": {
@@ -244,10 +218,23 @@
       "price": 224.95,
       "before": 0,
       "image": "",
-      "observed": 1796321930935,
-      "checked": 1796321930935,
+      "observed": 1796335651566,
+      "checked": 1796335651566,
       "compared": 1,
       "basis": "Next lowest retailer"
+    },
+    "zbv-100-100000065box": {
+      "url": "https://www.shoprbc.com/ca/shop/product_details.php?pid=55899354",
+      "retailer": "shopRBC",
+      "market": "CA",
+      "currency": "CAD",
+      "price": 165.96,
+      "before": 514,
+      "image": "https://www.shoprbc.com/images/alts/0160x0160_7a3a1a765f30c0354417a81805bd7570_3ff1fb9cd8ca8e8dce110baea5576aa5ad44139e.jpg",
+      "observed": 1796335651579,
+      "checked": 1796335651579,
+      "compared": 2,
+      "basis": "Retailer regular price"
     }
   },
   "deals": [
@@ -259,8 +246,8 @@
       "price": 238.96,
       "before": 346,
       "image": "https://www.shoprbc.com/images/alts/0160x0160_c0aa9f29c487d6dc38278274eb783123_c24a7f842c80e2058096e3841128b602d0fa2be7.jpg",
-      "observed": "2026-12-03T18:18:49.964Z",
-      "checked": 1796321929964,
+      "observed": "2026-12-03T22:07:30.605Z",
+      "checked": 1796335650605,
       "compared": 2,
       "basis": "Retailer regular price",
       "id": "market-CA-zbv-100-100001405wof",
@@ -270,7 +257,7 @@
       "spec": "100-100001405WOF",
       "brand": "AMD",
       "comparison": true,
-      "storeCheckedAt": "2026-12-03T18:18:49.964Z"
+      "storeCheckedAt": "2026-12-03T22:07:30.605Z"
     },
     {
       "url": "https://www.shoprbc.com/ca/shop/product_details.php?pid=58368598",
@@ -280,8 +267,8 @@
       "price": 636.96,
       "before": 749.95,
       "image": "https://www.shoprbc.com/images/alts/0160x0160_a3d92c223fe5c525ce8c38dc3f673e0a_fa541e5d97cac9e64b7a8a712c5e166d40c05c2e.jpg",
-      "observed": "2026-12-03T18:18:50.464Z",
-      "checked": 1796321930464,
+      "observed": "2026-12-03T22:07:31.187Z",
+      "checked": 1796335651187,
       "compared": 1,
       "basis": "Retailer regular price",
       "id": "market-CA-zbv-wds200t2x0e",
@@ -291,7 +278,7 @@
       "spec": "WDS200T2X0E",
       "brand": "WD",
       "comparison": true,
-      "storeCheckedAt": "2026-12-03T18:18:50.464Z"
+      "storeCheckedAt": "2026-12-03T22:07:31.187Z"
     },
     {
       "url": "https://www.shoprbc.com/ca/shop/product_details.php?pid=55899354",
@@ -301,8 +288,8 @@
       "price": 165.96,
       "before": 514,
       "image": "https://www.shoprbc.com/images/alts/0160x0160_7a3a1a765f30c0354417a81805bd7570_3ff1fb9cd8ca8e8dce110baea5576aa5ad44139e.jpg",
-      "observed": "2026-12-03T18:18:50.929Z",
-      "checked": 1796321930929,
+      "observed": "2026-12-03T22:07:31.579Z",
+      "checked": 1796335651579,
       "compared": 2,
       "basis": "Retailer regular price",
       "id": "market-CA-zbv-100-100000065box",
@@ -312,10 +299,10 @@
       "spec": "100-100000065BOX",
       "brand": "AMD",
       "comparison": true,
-      "storeCheckedAt": "2026-12-03T18:18:50.929Z"
+      "storeCheckedAt": "2026-12-03T22:07:31.579Z"
     }
   ],
-  "checked": 1796321931056,
-  "expires": 1796322531056,
+  "checked": 1796335651720,
+  "expires": 1796336251720,
   "available": true
 }
